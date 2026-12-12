@@ -1,0 +1,79 @@
+name: HGhubX Velvet iOS
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ios:
+    runs-on: macos-latest
+    timeout-minutes: 75
+    env:
+      APPLE_DEVELOPMENT_TEAM: ABCDE12345
+    steps:
+      - name: Checkout Velvet overlay
+        uses: actions/checkout@v4
+        with:
+          path: overlay
+
+      - name: Checkout upstream zxsos/HGhubX v3.8.2
+        uses: actions/checkout@v4
+        with:
+          repository: zxsos/HGhubX
+          ref: db5513f4c4b660258069362459fcfc526f4a500a
+          path: source
+
+      - name: Apply Velvet overlay files
+        run: |
+          cp -R overlay/src/* source/src/
+          ls -la source/src/shared/lib/velvet.ts source/src/styles/velvet.css source/src/features/settings/VelvetAtelier.tsx
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.25.0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install dependencies
+        working-directory: source
+        run: pnpm install --frozen-lockfile
+
+      - name: TypeScript & Vite verification build
+        working-directory: source
+        run: pnpm build
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios,aarch64-apple-ios-sim
+
+      - name: Generate iOS project
+        working-directory: source
+        run: |
+          pnpm tauri ios init --ci
+          for plist in $(find src-tauri/gen/apple -name "Info.plist"); do
+            for key in "UISupportedInterfaceOrientations" "UISupportedInterfaceOrientations~iphone" "UISupportedInterfaceOrientations~ipad"; do
+              /usr/libexec/PlistBuddy -c "Delete :${key}" "$plist" 2>/dev/null || true
+              /usr/libexec/PlistBuddy -c "Add :${key} array" "$plist"
+              /usr/libexec/PlistBuddy -c "Add :${key}:0 string UIInterfaceOrientationPortrait" "$plist"
+              /usr/libexec/PlistBuddy -c "Add :${key}:1 string UIInterfaceOrientationLandscapeLeft" "$plist"
+              /usr/libexec/PlistBuddy -c "Add :${key}:2 string UIInterfaceOrientationLandscapeRight" "$plist"
+            done
+            /usr/libexec/PlistBuddy -c "Delete :NSCameraUsageDescription" "$plist" 2>/dev/null || true
+            /usr/libexec/PlistBuddy -c "Add :NSCameraUsageDescription string 扫描电视端二维码以配置视频源并同步数据" "$plist"
+          done
+
+      - name: Build unsigned iOS IPA
+        working-directory: source
+        run: bash scripts/build-ios-unsigned.sh 3.8.2-Velvet
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: HGhubX-Velvet-iOS
+          path: source/artifacts/*.ipa
+          if-no-files-found: error
