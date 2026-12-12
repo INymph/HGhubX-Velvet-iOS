@@ -2,7 +2,14 @@ import { useSyncExternalStore } from "react";
 import { isIos } from "../api/api";
 import { readStorage, STORAGE_KEYS } from "../storage/storage";
 
-export const VELVET_ATMOS = ["obsidian", "celadon", "bordeaux", "titanium"] as const;
+export const VELVET_ATMOS = [
+  // 静谧极简 (Quiet Minimalism)
+  "cashmere", "sage", "terracotta", "linen",
+  // 深邃质感 (Deep Material)
+  "abyss", "gunmetal", "indigo", "espresso",
+  // 自然松弛 (Organic Ease)
+  "moss", "apricot", "morandi", "fig",
+] as const;
 export const VELVET_MATERIALS = ["satin", "glass", "oled"] as const;
 export const VELVET_SPRINGS = ["off", "calm", "jelly", "hyper"] as const;
 
@@ -17,9 +24,16 @@ export interface VelvetState {
 }
 
 const DEFAULT_STATE: VelvetState = {
-  atmos: "obsidian",
+  atmos: "abyss",
   material: "satin",
   spring: "jelly",
+};
+
+const LEGACY_ATMOS_MAP: Record<string, VelvetAtmos> = {
+  obsidian: "abyss",
+  celadon: "moss",
+  bordeaux: "espresso",
+  titanium: "gunmetal",
 };
 
 function pick<T extends string>(val: unknown, list: readonly T[], fallback: T): T {
@@ -33,8 +47,11 @@ function loadInitial(): VelvetState {
     const raw = readStorage(STORAGE_KEYS.velvet);
     if (!raw) return { ...DEFAULT_STATE };
     const parsed = JSON.parse(raw) as Partial<Record<keyof VelvetState, unknown>>;
+    const rawAtmos = typeof parsed.atmos === "string"
+      ? (LEGACY_ATMOS_MAP[parsed.atmos] ?? parsed.atmos)
+      : undefined;
     return {
-      atmos: pick(parsed.atmos, VELVET_ATMOS, DEFAULT_STATE.atmos),
+      atmos: pick(rawAtmos, VELVET_ATMOS, DEFAULT_STATE.atmos),
       material: pick(parsed.material, VELVET_MATERIALS, DEFAULT_STATE.material),
       spring: pick(parsed.spring, VELVET_SPRINGS, DEFAULT_STATE.spring),
     };

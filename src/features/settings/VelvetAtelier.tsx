@@ -5,7 +5,6 @@ import {
   animateJellyPop,
   updateVelvet,
   useVelvet,
-  VELVET_ATMOS,
   VELVET_MATERIALS,
   VELVET_SPRINGS,
   type VelvetAtmos,
@@ -14,12 +13,40 @@ import {
 } from "../../shared/lib/velvet";
 import { Button, SegmentedControl } from "../../shared/ui/ios/controls";
 
-const ATMOS_LABELS: Record<VelvetAtmos, string> = {
-  obsidian: "曜石",
-  celadon: "青瓷",
-  bordeaux: "勃艮第",
-  titanium: "钛金",
-};
+interface PaletteItem {
+  id: VelvetAtmos;
+  label: string;
+}
+
+const PALETTE_GROUPS: readonly { title: string; items: readonly PaletteItem[] }[] = [
+  {
+    title: "静谧极简 · 低饱和中性过渡",
+    items: [
+      { id: "cashmere", label: "羊绒" },
+      { id: "sage", label: "鼠尾草" },
+      { id: "terracotta", label: "陶土" },
+      { id: "linen", label: "原麻" },
+    ],
+  },
+  {
+    title: "深邃质感 · 哑光与微光",
+    items: [
+      { id: "abyss", label: "深海金" },
+      { id: "gunmetal", label: "枪灰银" },
+      { id: "indigo", label: "靛青" },
+      { id: "espresso", label: "胡桃" },
+    ],
+  },
+  {
+    title: "自然松弛 · 柔和莫兰迪",
+    items: [
+      { id: "moss", label: "苔痕" },
+      { id: "apricot", label: "柔杏" },
+      { id: "morandi", label: "雾蓝" },
+      { id: "fig", label: "灰紫" },
+    ],
+  },
+];
 
 const MATERIAL_LABELS: Record<VelvetMaterial, string> = {
   satin: "缎面",
@@ -41,7 +68,7 @@ const HAPTIC_SAMPLES: readonly { kind: HapticKind; label: string }[] = [
   { kind: "heavy", label: "重击" },
 ];
 
-/** Velvet Atelier: live appearance, material, spring-physics & haptic studio for iOS. */
+/** Velvet Atelier: 12 restrained editorial palettes, 70:25:5 ratio bar, spring physics & haptic studio. */
 export default function VelvetAtelier() {
   const stageRef = useRef<HTMLDivElement>(null);
   const velvet = useVelvet();
@@ -53,10 +80,10 @@ export default function VelvetAtelier() {
   };
 
   return (
-    <section className="velvet-atelier" aria-label="Velvet 视觉工坊">
+    <section className="velvet-atelier" aria-label="Velvet 色彩与弹性工坊">
       <div ref={stageRef} className="velvet-stage">
         <div className="velvet-stage-top">
-          <span className="velvet-eyebrow">VELVET ATELIER · 3.8.2</span>
+          <span className="velvet-eyebrow">VELVET 12 · 70 : 25 : 5</span>
           <Button
             type="button"
             data-haptic="medium"
@@ -69,28 +96,40 @@ export default function VelvetAtelier() {
             弹一下
           </Button>
         </div>
-        <strong className="velvet-stage-title">质感与弹性工坊</strong>
-        <p className="velvet-stage-sub">实时预览配色、材质、果冻阻尼与原生 Taptic 触感</p>
-        <div className="velvet-swatches" role="group" aria-label="氛围配色">
-          {VELVET_ATMOS.map((atmos) => (
-            <Button
-              key={atmos}
-              type="button"
-              data-v-swatch={atmos}
-              data-haptic="tick"
-              aria-pressed={velvet.atmos === atmos}
-              className="velvet-swatch"
-              onClick={() => {
-                updateVelvet({ atmos });
-                triggerHaptic("tick");
-                bounce();
-              }}
-            >
-              <span className="velvet-swatch-dot" aria-hidden="true" />
-              <span>{ATMOS_LABELS[atmos]}</span>
-            </Button>
-          ))}
+        <strong className="velvet-stage-title">十二色高级灰工坊</strong>
+        <p className="velvet-stage-sub">低饱和过渡 · 70% 底色 / 25% 结构 / 5% 点缀</p>
+
+        <div className="velvet-ratio-bar" aria-hidden="true">
+          <span className="velvet-ratio-70" />
+          <span className="velvet-ratio-25" />
+          <span className="velvet-ratio-5" />
         </div>
+
+        {PALETTE_GROUPS.map((group) => (
+          <div key={group.title} className="velvet-group">
+            <div className="velvet-group-label">{group.title}</div>
+            <div className="velvet-grid" role="group" aria-label={group.title}>
+              {group.items.map((item) => (
+                <Button
+                  key={item.id}
+                  type="button"
+                  data-v-swatch={item.id}
+                  data-haptic="tick"
+                  aria-pressed={velvet.atmos === item.id}
+                  className="velvet-chip"
+                  onClick={() => {
+                    updateVelvet({ atmos: item.id });
+                    triggerHaptic("tick");
+                    bounce();
+                  }}
+                >
+                  <span className="velvet-chip-dot" aria-hidden="true" />
+                  <span>{item.label}</span>
+                </Button>
+              ))}
+            </div>
+          </div>
+        ))}
       </div>
 
       <div className="velvet-controls">
