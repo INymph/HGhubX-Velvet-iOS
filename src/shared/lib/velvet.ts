@@ -3,12 +3,8 @@ import { isIos } from "../api/api";
 import { readStorage, STORAGE_KEYS } from "../storage/storage";
 
 export const VELVET_ATMOS = [
-  // 静谧极简 (Quiet Minimalism)
-  "cashmere", "sage", "terracotta", "linen",
-  // 深邃质感 (Deep Material)
-  "abyss", "gunmetal", "indigo", "espresso",
-  // 自然松弛 (Organic Ease)
-  "moss", "apricot", "morandi", "fig",
+  "sky", "citrus", "peach",
+  "berry", "violet", "cobalt",
 ] as const;
 export const VELVET_MATERIALS = ["satin", "glass", "oled"] as const;
 export const VELVET_SPRINGS = ["off", "calm", "jelly", "hyper"] as const;
@@ -24,16 +20,28 @@ export interface VelvetState {
 }
 
 const DEFAULT_STATE: VelvetState = {
-  atmos: "abyss",
+  atmos: "sky",
   material: "satin",
   spring: "jelly",
 };
 
 const LEGACY_ATMOS_MAP: Record<string, VelvetAtmos> = {
-  obsidian: "abyss",
-  celadon: "moss",
-  bordeaux: "espresso",
-  titanium: "gunmetal",
+  obsidian: "cobalt",
+  celadon: "citrus",
+  bordeaux: "berry",
+  titanium: "sky",
+  cashmere: "peach",
+  sage: "citrus",
+  terracotta: "peach",
+  linen: "peach",
+  abyss: "cobalt",
+  gunmetal: "sky",
+  indigo: "violet",
+  espresso: "berry",
+  moss: "citrus",
+  apricot: "peach",
+  morandi: "sky",
+  fig: "violet",
 };
 
 function pick<T extends string>(val: unknown, list: readonly T[], fallback: T): T {

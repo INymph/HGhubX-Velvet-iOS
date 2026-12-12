@@ -1,155 +1,98 @@
 /* ===================================================================
-   HGhubX Velvet Design System · 12 Restrained Editorial Palettes
-   Follows 70 : 25 : 5 visual proportion, low saturation & neutral bridges.
+   HGhubX Velvet Pop · 6 Fresh, Vibrant & Youthful Palettes
+   Airy contrast, juicy gradients & crisp modern surfaces.
    =================================================================== */
 
-/* --- Family A · 静谧极简 (Quiet Minimalism) --- */
-html[data-velvet="cashmere"], [data-v-swatch="cashmere"] {
-  --v-accent: #c8b498;
-  --v-accent-strong: #9f8a6e;
-  --v-accent-soft: #26221d;
-  --v-accent-ink: #6e5b42;
-  --v-glow: rgb(200 180 152 / 0.11);
-  --v-d-canvas: #12110f; --v-d-bg: #171513; --v-d-s1: #1f1c19; --v-d-s2: #272420; --v-d-s3: #312d28;
-  --v-l-canvas: #f1ede6; --v-l-bg: #f6f3ee; --v-l-s1: #fbf9f5; --v-l-s2: #ebe5dc; --v-l-s3: #e1dad0;
+/* 1. 晴空海盐 (Summer Sky & Sea Salt) */
+html[data-velvet="sky"], [data-v-swatch="sky"] {
+  --v-accent: #56d0ff;
+  --v-accent-strong: #1fa2ff;
+  --v-accent-soft: #102b3d;
+  --v-accent-ink: #0284c7;
+  --v-glow: rgb(56 189 248 / 0.24);
+  --v-d-canvas: #07111a; --v-d-bg: #0b1824; --v-d-s1: #122435; --v-d-s2: #193046; --v-d-s3: #223d58;
+  --v-l-canvas: #e9f6ff; --v-l-bg: #f3faff; --v-l-s1: #ffffff; --v-l-s2: #e6f4ff; --v-l-s3: #d3ecff;
 }
 
-html[data-velvet="sage"], [data-v-swatch="sage"] {
-  --v-accent: #9eb0a1;
-  --v-accent-strong: #738777;
-  --v-accent-soft: #1b211d;
-  --v-accent-ink: #465b4a;
-  --v-glow: rgb(158 176 161 / 0.11);
-  --v-d-canvas: #0f1110; --v-d-bg: #141715; --v-d-s1: #1b1f1d; --v-d-s2: #232825; --v-d-s3: #2c332f;
-  --v-l-canvas: #ebeee9; --v-l-bg: #f2f4f0; --v-l-s1: #f9faf8; --v-l-s2: #e3e8e2; --v-l-s3: #d8dfd7;
+/* 2. 青柠气泡 (Lime & Mint Soda) */
+html[data-velvet="citrus"], [data-v-swatch="citrus"] {
+  --v-accent: #5ef2b6;
+  --v-accent-strong: #10c98f;
+  --v-accent-soft: #0e2e26;
+  --v-accent-ink: #059669;
+  --v-glow: rgb(52 211 153 / 0.24);
+  --v-d-canvas: #061310; --v-d-bg: #0a1b17; --v-d-s1: #112722; --v-d-s2: #18342d; --v-d-s3: #21433a;
+  --v-l-canvas: #e9fbf3; --v-l-bg: #f3fdf8; --v-l-s1: #ffffff; --v-l-s2: #e2f9ee; --v-l-s3: #ccf3e1;
 }
 
-html[data-velvet="terracotta"], [data-v-swatch="terracotta"] {
-  --v-accent: #c48e78;
-  --v-accent-strong: #9c6853;
-  --v-accent-soft: #271d1a;
-  --v-accent-ink: #7d4732;
-  --v-glow: rgb(196 142 120 / 0.11);
-  --v-d-canvas: #13100f; --v-d-bg: #191513; --v-d-s1: #211b19; --v-d-s2: #2a2320; --v-d-s3: #352c28;
-  --v-l-canvas: #f2ebe6; --v-l-bg: #f7f2ee; --v-l-s1: #fcf9f7; --v-l-s2: #ece2dc; --v-l-s3: #e3d6ce;
+/* 3. 蜜桃苏打 (Sunny Peach Fizz) */
+html[data-velvet="peach"], [data-v-swatch="peach"] {
+  --v-accent: #ffad66;
+  --v-accent-strong: #ff6b4a;
+  --v-accent-soft: #361e16;
+  --v-accent-ink: #ea580c;
+  --v-glow: rgb(251 146 60 / 0.26);
+  --v-d-canvas: #140d0a; --v-d-bg: #1c130f; --v-d-s1: #271b16; --v-d-s2: #33241d; --v-d-s3: #412e25;
+  --v-l-canvas: #fff1e8; --v-l-bg: #fff7f2; --v-l-s1: #ffffff; --v-l-s2: #ffece0; --v-l-s3: #ffddc7;
 }
 
-html[data-velvet="linen"], [data-v-swatch="linen"] {
-  --v-accent: #b8a082;
-  --v-accent-strong: #8d785e;
-  --v-accent-soft: #231f1a;
-  --v-accent-ink: #665339;
-  --v-glow: rgb(184 160 130 / 0.1);
-  --v-d-canvas: #11100f; --v-d-bg: #161513; --v-d-s1: #1e1c19; --v-d-s2: #26231f; --v-d-s3: #302c27;
-  --v-l-canvas: #efebe3; --v-l-bg: #f4f1eb; --v-l-s1: #faf8f4; --v-l-s2: #e9e4da; --v-l-s3: #dfd9cd;
+/* 4. 莓果汽水 (Berry Sparkler) */
+html[data-velvet="berry"], [data-v-swatch="berry"] {
+  --v-accent: #ff7fa6;
+  --v-accent-strong: #f43f74;
+  --v-accent-soft: #381524;
+  --v-accent-ink: #e11d62;
+  --v-glow: rgb(251 113 133 / 0.25);
+  --v-d-canvas: #140a10; --v-d-bg: #1c0f16; --v-d-s1: #281620; --v-d-s2: #341d2a; --v-d-s3: #432536;
+  --v-l-canvas: #fff0f5; --v-l-bg: #fff7fa; --v-l-s1: #ffffff; --v-l-s2: #ffe5ee; --v-l-s3: #ffd1e1;
 }
 
-/* --- Family B · 深邃质感 (Deep Material) --- */
-html[data-velvet="abyss"], [data-v-swatch="abyss"] {
-  --v-accent: #c7b086;
-  --v-accent-strong: #9b845d;
-  --v-accent-soft: #1d2024;
-  --v-accent-ink: #6d5a36;
-  --v-glow: rgb(199 176 134 / 0.11);
-  --v-d-canvas: #0b0f14; --v-d-bg: #10151c; --v-d-s1: #161d26; --v-d-s2: #1d2530; --v-d-s3: #252f3c;
-  --v-l-canvas: #e9edf1; --v-l-bg: #f0f3f6; --v-l-s1: #f8fafc; --v-l-s2: #e1e6ec; --v-l-s3: #d6dde5;
+/* 5. 葡萄星云 (Electric Grape) */
+html[data-velvet="violet"], [data-v-swatch="violet"] {
+  --v-accent: #b894ff;
+  --v-accent-strong: #7c5cff;
+  --v-accent-soft: #24193f;
+  --v-accent-ink: #7c3aed;
+  --v-glow: rgb(167 139 250 / 0.26);
+  --v-d-canvas: #0d0917; --v-d-bg: #130e21; --v-d-s1: #1c1530; --v-d-s2: #261d40; --v-d-s3: #322652;
+  --v-l-canvas: #f2eeff; --v-l-bg: #f8f6ff; --v-l-s1: #ffffff; --v-l-s2: #ede6ff; --v-l-s3: #dfd4ff;
 }
 
-html[data-velvet="gunmetal"], [data-v-swatch="gunmetal"] {
-  --v-accent: #b6c0cb;
-  --v-accent-strong: #8793a1;
-  --v-accent-soft: #1d2126;
-  --v-accent-ink: #475361;
-  --v-glow: rgb(182 192 203 / 0.1);
-  --v-d-canvas: #0d0f12; --v-d-bg: #121519; --v-d-s1: #191d22; --v-d-s2: #21262c; --v-d-s3: #2a3038;
-  --v-l-canvas: #ebedf0; --v-l-bg: #f2f4f6; --v-l-s1: #f9fafb; --v-l-s2: #e4e7eb; --v-l-s3: #dadfe5;
-}
-
-html[data-velvet="indigo"], [data-v-swatch="indigo"] {
-  --v-accent: #9ea8c4;
-  --v-accent-strong: #737e9c;
-  --v-accent-soft: #1a1c26;
-  --v-accent-ink: #454f70;
-  --v-glow: rgb(158 168 196 / 0.11);
-  --v-d-canvas: #0d0e14; --v-d-bg: #12141c; --v-d-s1: #191c26; --v-d-s2: #212430; --v-d-s3: #2a2e3c;
-  --v-l-canvas: #ecedf2; --v-l-bg: #f2f3f7; --v-l-s1: #f9f9fc; --v-l-s2: #e4e6ee; --v-l-s3: #dadde8;
-}
-
-html[data-velvet="espresso"], [data-v-swatch="espresso"] {
-  --v-accent: #c79d8e;
-  --v-accent-strong: #9b7365;
-  --v-accent-soft: #241b18;
-  --v-accent-ink: #72493b;
-  --v-glow: rgb(199 157 142 / 0.11);
-  --v-d-canvas: #100d0b; --v-d-bg: #161210; --v-d-s1: #1e1916; --v-d-s2: #27201c; --v-d-s3: #312924;
-  --v-l-canvas: #f0ebe5; --v-l-bg: #f5f1ec; --v-l-s1: #fbf8f5; --v-l-s2: #e8e0d8; --v-l-s3: #dfd5cc;
-}
-
-/* --- Family C · 自然松弛 (Organic Ease) --- */
-html[data-velvet="moss"], [data-v-swatch="moss"] {
-  --v-accent: #8fa996;
-  --v-accent-strong: #67816f;
-  --v-accent-soft: #171f1b;
-  --v-accent-ink: #3e5947;
-  --v-glow: rgb(143 169 150 / 0.11);
-  --v-d-canvas: #0c100f; --v-d-bg: #111614; --v-d-s1: #171e1b; --v-d-s2: #1f2724; --v-d-s3: #28322e;
-  --v-l-canvas: #eceee8; --v-l-bg: #f2f4ef; --v-l-s1: #f9faf7; --v-l-s2: #e3e6dd; --v-l-s3: #d9ddd2;
-}
-
-html[data-velvet="apricot"], [data-v-swatch="apricot"] {
-  --v-accent: #d1a494;
-  --v-accent-strong: #a87b6b;
-  --v-accent-soft: #261e1d;
-  --v-accent-ink: #7c4f41;
-  --v-glow: rgb(209 164 148 / 0.11);
-  --v-d-canvas: #120f10; --v-d-bg: #181415; --v-d-s1: #201b1c; --v-d-s2: #292224; --v-d-s3: #332b2d;
-  --v-l-canvas: #f3ece8; --v-l-bg: #f8f3f0; --v-l-s1: #fcf9f7; --v-l-s2: #ece2dd; --v-l-s3: #e3d7d1;
-}
-
-html[data-velvet="morandi"], [data-v-swatch="morandi"] {
-  --v-accent: #8ea5b8;
-  --v-accent-strong: #647b8e;
-  --v-accent-soft: #171d23;
-  --v-accent-ink: #3c5468;
-  --v-glow: rgb(142 165 184 / 0.11);
-  --v-d-canvas: #0d1013; --v-d-bg: #12161a; --v-d-s1: #181e23; --v-d-s2: #20272d; --v-d-s3: #293139;
-  --v-l-canvas: #eaedf0; --v-l-bg: #f1f3f5; --v-l-s1: #f8fafb; --v-l-s2: #e1e6ea; --v-l-s3: #d6dde3;
-}
-
-html[data-velvet="fig"], [data-v-swatch="fig"] {
-  --v-accent: #b398ad;
-  --v-accent-strong: #876e81;
-  --v-accent-soft: #211b22;
-  --v-accent-ink: #5f4659;
-  --v-glow: rgb(179 152 173 / 0.11);
-  --v-d-canvas: #110e12; --v-d-bg: #171318; --v-d-s1: #1f1a20; --v-d-s2: #272129; --v-d-s3: #312a33;
-  --v-l-canvas: #f0ecf0; --v-l-bg: #f5f2f5; --v-l-s1: #faf8fa; --v-l-s2: #e8e2e8; --v-l-s3: #dfd7df;
+/* 6. 蔚蓝跃动 (Vibrant Cobalt) */
+html[data-velvet="cobalt"], [data-v-swatch="cobalt"] {
+  --v-accent: #7aaeff;
+  --v-accent-strong: #3b7bff;
+  --v-accent-soft: #132140;
+  --v-accent-ink: #2563eb;
+  --v-glow: rgb(96 165 250 / 0.25);
+  --v-d-canvas: #080d18; --v-d-bg: #0c1424; --v-d-s1: #131f36; --v-d-s2: #1b2b48; --v-d-s3: #24395d;
+  --v-l-canvas: #ebf2ff; --v-l-bg: #f4f8ff; --v-l-s1: #ffffff; --v-l-s2: #e5efff; --v-l-s3: #d2e3ff;
 }
 
 @media (forced-colors: none) {
-  /* --- Dark Mode (no harsh pure white; soft off-white ink & tactile borders) --- */
+  /* --- Crisp Dark Mode --- */
   html[data-velvet] .plat-ios {
     --p-canvas: var(--v-d-canvas);
     --p-bg: var(--v-d-bg);
     --p-s1: var(--v-d-s1);
     --p-s2: var(--v-d-s2);
     --p-s3: var(--v-d-s3);
-    --p-s4: #3c3a3e;
-    --p-on: #ebe6df;
-    --p-mut: #b3ada4;
-    --p-dim: #8c867e;
+    --p-s4: #384152;
+    --p-on: #f6f8fc;
+    --p-mut: #c1cad9;
+    --p-dim: #95a2b8;
     --p-primary: var(--v-accent);
-    --p-on-primary: #171411;
+    --p-on-primary: #0b1018;
     --p-accent: var(--v-accent);
     --p-pc: var(--v-accent-soft);
     --p-on-pc: var(--v-accent);
     --p-sec: var(--v-d-s2);
-    --p-on-sec: #e6e0d8;
+    --p-on-sec: #f0f4fa;
     --p-glow: var(--v-glow);
     --p-tint: var(--v-accent-soft);
-    --ios-edge: rgb(255 250 242 / 0.075);
-    --v-sheen: rgb(255 250 242 / 0.055);
-    --v-shadow: 0 10px 26px rgb(0 0 0 / 0.32), 0 2px 6px rgb(0 0 0 / 0.22);
+    --ios-edge: rgb(255 255 255 / 0.11);
+    --v-sheen: rgb(255 255 255 / 0.08);
+    --v-shadow: 0 10px 28px rgb(0 0 0 / 0.34), 0 2px 6px rgb(0 0 0 / 0.22);
     --r-md: 20px;
     --r-lg: 28px;
   }
@@ -158,43 +101,44 @@ html[data-velvet="fig"], [data-v-swatch="fig"] {
   html[data-velvet][data-velvet-mat="oled"] .plat-ios {
     --p-canvas: #000000;
     --p-bg: #000000;
-    --p-s1: #0b0b0d;
-    --p-s2: #141417;
-    --p-s3: #1d1d21;
-    --ios-edge: rgb(255 250 242 / 0.1);
-    --v-sheen: rgb(255 250 242 / 0.04);
+    --p-s1: #0c0d10;
+    --p-s2: #15171d;
+    --p-s3: #1f222a;
+    --ios-edge: rgb(255 255 255 / 0.13);
+    --v-sheen: rgb(255 255 255 / 0.06);
     --v-shadow: 0 0 0 1px var(--ios-edge);
   }
 
-  /* --- Warm Neutral Light Mode (never blinding pure white) --- */
+  /* --- Bright Sunlit Light Mode --- */
   html.theme-light[data-velvet] .plat-ios {
     --p-canvas: var(--v-l-canvas);
     --p-bg: var(--v-l-bg);
     --p-s1: var(--v-l-s1);
     --p-s2: var(--v-l-s2);
     --p-s3: var(--v-l-s3);
-    --p-s4: #cfc9c0;
-    --p-on: #23201d;
-    --p-mut: #5c564f;
-    --p-dim: #7b746c;
+    --p-s4: #cbd5e1;
+    --p-on: #111827;
+    --p-mut: #475569;
+    --p-dim: #64748b;
     --p-primary: var(--v-accent-ink);
-    --p-on-primary: #faf8f5;
+    --p-on-primary: #ffffff;
     --p-accent: var(--v-accent-ink);
     --p-pc: var(--v-l-s2);
     --p-on-pc: var(--v-accent-ink);
     --p-sec: var(--v-l-s2);
-    --p-on-sec: #322d29;
+    --p-on-sec: #1e293b;
     --p-glow: var(--v-glow);
     --p-tint: var(--v-l-s2);
-    --ios-edge: rgb(35 32 29 / 0.075);
-    --v-sheen: rgb(255 253 249 / 0.88);
-    --v-shadow: 0 8px 22px rgb(35 28 20 / 0.055), 0 1px 3px rgb(35 28 20 / 0.04);
+    --ios-edge: rgb(15 23 42 / 0.08);
+    --v-sheen: rgb(255 255 255 / 0.94);
+    --v-shadow: 0 8px 24px rgb(15 23 42 / 0.065), 0 1px 3px rgb(15 23 42 / 0.04);
   }
 
-  /* --- Page Canvas: 70% Quiet Neutral + Subtle Horizon Glow --- */
+  /* --- Lively Page Canvas with Airy Horizon Glow --- */
   html[data-velvet] .plat-ios :is(.ios-settings-page, .ios-page:not(.hg-player-ui)) {
     background:
-      radial-gradient(ellipse 95% 220px at 50% -48px, var(--v-glow), transparent 72%),
+      radial-gradient(ellipse 98% 280px at 85% -36px, var(--v-glow), transparent 68%),
+      radial-gradient(ellipse 75% 200px at 10% -20px, var(--v-glow), transparent 72%),
       var(--p-bg);
   }
   html[data-velvet][data-velvet-mat="oled"] .plat-ios :is(.ios-settings-page, .ios-page:not(.hg-player-ui)) {
@@ -202,13 +146,13 @@ html[data-velvet="fig"], [data-v-swatch="fig"] {
   }
 
   html[data-velvet] .plat-ios .ios-page-title {
-    font-weight: 730;
-    letter-spacing: -0.026em;
+    font-weight: 760;
+    letter-spacing: -0.028em;
   }
 
-  /* --- 25% Structural Satin Cards (zero stacked blur overhead) --- */
+  /* --- Crisp Satin Cards (performance-first, zero stacked blur stalls) --- */
   html[data-velvet] .plat-ios :is(.ios-setting-group, .ios-account-card, .ios-dialog, .ios-form.ios-search-form) {
-    background: linear-gradient(168deg, var(--v-sheen), transparent 44%), var(--p-s1);
+    background: linear-gradient(162deg, var(--v-sheen), transparent 46%), var(--p-s1);
     border: 0;
     box-shadow: inset 0 1px 0 var(--v-sheen), inset 0 0 0 1px var(--ios-edge), var(--v-shadow);
     -webkit-backdrop-filter: none;
@@ -216,12 +160,12 @@ html[data-velvet="fig"], [data-v-swatch="fig"] {
   }
 
   html[data-velvet][data-velvet-mat="glass"] .plat-ios :is(.ios-setting-group, .ios-account-card, .ios-dialog) {
-    background: linear-gradient(155deg, rgb(255 252 246 / 0.08), rgb(255 252 246 / 0.015) 60%), color-mix(in srgb, var(--p-s1) 82%, transparent);
-    -webkit-backdrop-filter: saturate(1.25) blur(18px);
-    backdrop-filter: saturate(1.25) blur(18px);
+    background: linear-gradient(155deg, rgb(255 255 255 / 0.12), rgb(255 255 255 / 0.02) 60%), color-mix(in srgb, var(--p-s1) 80%, transparent);
+    -webkit-backdrop-filter: saturate(1.5) blur(18px);
+    backdrop-filter: saturate(1.5) blur(18px);
   }
   html.theme-light[data-velvet][data-velvet-mat="glass"] .plat-ios :is(.ios-setting-group, .ios-account-card, .ios-dialog) {
-    background: linear-gradient(155deg, rgb(255 253 249 / 0.86), rgb(255 253 249 / 0.66)), color-mix(in srgb, var(--p-s1) 80%, transparent);
+    background: linear-gradient(155deg, rgb(255 255 255 / 0.9), rgb(255 255 255 / 0.7)), color-mix(in srgb, var(--p-s1) 78%, transparent);
   }
 
   html[data-velvet] .plat-ios .ios-settings-page > .ios-subpage-header {
@@ -241,7 +185,7 @@ html[data-velvet="fig"], [data-v-swatch="fig"] {
   html[data-velvet] .plat-ios .ios-setting-icon {
     width: 36px;
     height: 36px;
-    border-radius: 12px;
+    border-radius: 13px;
     color: var(--v-accent);
     background: var(--v-accent-soft);
     box-shadow: inset 0 1px 0 var(--v-sheen), inset 0 0 0 1px var(--ios-edge);
@@ -251,52 +195,53 @@ html[data-velvet="fig"], [data-v-swatch="fig"] {
     background: var(--v-l-s2);
   }
 
-  /* --- 5% Accent Restraint on Switches & Active Dock --- */
+  /* --- Vibrant Switches & Segmented Controls --- */
   html[data-velvet] .plat-ios .ios-switch-thumb {
-    background: #faf7f2;
-    box-shadow: 0 2px 5px rgb(0 0 0 / 0.28), inset 0 -1px 0 rgb(0 0 0 / 0.06);
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgb(0 0 0 / 0.25);
   }
   html[data-velvet] .plat-ios .ios-switch[data-state="on"] .ios-switch-track {
     background: linear-gradient(135deg, var(--v-accent), var(--v-accent-strong));
     border-color: transparent;
   }
   html.theme-light[data-velvet] .plat-ios .ios-switch[data-state="on"] .ios-switch-track {
-    background: var(--v-accent-ink);
+    background: linear-gradient(135deg, var(--v-accent-ink), var(--v-accent-strong));
   }
   html[data-velvet] .plat-ios .ios-segmented {
     background: var(--p-s2);
-    border-radius: 14px;
+    border-radius: 15px;
     box-shadow: inset 0 0 0 1px var(--ios-edge);
   }
   html[data-velvet] .plat-ios .ios-segmented-indicator {
-    border-radius: 10px;
+    border-radius: 11px;
     background: var(--p-s1);
-    box-shadow: 0 2px 7px rgb(0 0 0 / 0.16), inset 0 1px 0 var(--v-sheen);
+    box-shadow: 0 2px 8px rgb(0 0 0 / 0.16), inset 0 1px 0 var(--v-sheen);
   }
 
+  /* --- Floating Pop Nav Dock --- */
   html[data-velvet] .plat-ios .ios-mobile-nav .hg-glass {
     background: linear-gradient(160deg, var(--v-sheen), transparent 60%), color-mix(in srgb, var(--p-s1) 96%, transparent);
     border: 1px solid var(--ios-edge);
-    box-shadow: 0 12px 30px rgb(0 0 0 / 0.3), inset 0 1px 0 var(--v-sheen);
+    box-shadow: 0 12px 32px rgb(0 0 0 / 0.3), inset 0 1px 0 var(--v-sheen);
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
   }
   html[data-velvet][data-velvet-mat="glass"] .plat-ios .ios-mobile-nav .hg-glass {
-    background: linear-gradient(160deg, rgb(255 252 246 / 0.09), transparent 60%), color-mix(in srgb, var(--p-s1) 76%, transparent);
-    -webkit-backdrop-filter: saturate(1.3) blur(22px);
-    backdrop-filter: saturate(1.3) blur(22px);
+    background: linear-gradient(160deg, rgb(255 255 255 / 0.12), transparent 60%), color-mix(in srgb, var(--p-s1) 76%, transparent);
+    -webkit-backdrop-filter: saturate(1.5) blur(22px);
+    backdrop-filter: saturate(1.5) blur(22px);
   }
   html[data-velvet] .plat-ios .ios-mobile-nav[data-over-video="true"] .hg-glass {
-    background: linear-gradient(160deg, rgb(255 252 246 / 0.07), transparent 60%), rgb(14 14 16 / 0.92);
-    border-color: rgb(255 250 242 / 0.12);
+    background: linear-gradient(160deg, rgb(255 255 255 / 0.08), transparent 60%), rgb(12 14 20 / 0.9);
+    border-color: rgb(255 255 255 / 0.14);
   }
   html[data-velvet] .plat-ios .ios-mobile-nav .hg-drop > .ios-liquid-fill {
     background: linear-gradient(135deg, var(--v-accent), var(--v-accent-strong));
     border: 0;
-    box-shadow: inset 0 1px 1px rgb(255 252 246 / 0.42), 0 4px 12px rgb(0 0 0 / 0.22);
+    box-shadow: inset 0 1px 1px rgb(255 255 255 / 0.55), 0 4px 14px var(--v-glow);
   }
   html[data-velvet] .plat-ios .ios-mobile-nav .ios-mobile-nav-item:is([aria-current="page"], [data-preview="true"]) {
-    color: #171411;
+    color: #0b1018;
     text-shadow: none;
   }
   html[data-velvet] .plat-ios .ios-mobile-nav .ios-nav-glow {
@@ -305,11 +250,11 @@ html[data-velvet="fig"], [data-v-swatch="fig"] {
 
   html[data-velvet] .plat-ios .ios-poster-art {
     border-radius: 16px;
-    box-shadow: 0 6px 16px rgb(0 0 0 / 0.18);
+    box-shadow: 0 6px 18px rgb(0 0 0 / 0.2);
   }
   html[data-velvet] .plat-ios .velvet-pause-btn {
-    background: linear-gradient(145deg, rgb(28 25 22 / 0.84), rgb(12 11 10 / 0.88)) !important;
-    box-shadow: inset 0 1px 0 rgb(255 250 242 / 0.22), inset 0 0 0 1px var(--v-accent), 0 12px 30px rgb(0 0 0 / 0.42) !important;
+    background: linear-gradient(145deg, rgb(18 22 30 / 0.84), rgb(8 10 16 / 0.9)) !important;
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.28), inset 0 0 0 1.5px var(--v-accent), 0 10px 30px var(--v-glow) !important;
   }
   html[data-velvet] .plat-ios .velvet-pause-btn svg {
     color: var(--v-accent);
@@ -320,7 +265,7 @@ html[data-velvet] .plat-ios .ios-tab-pane-hidden {
   contain: layout style paint;
 }
 
-/* --- Velvet Atelier: Editorial 12-Palette Studio --- */
+/* --- Velvet Pop Atelier · 6 Fresh Swatches --- */
 .velvet-atelier {
   margin: 0 0 16px;
   border-radius: 26px;
@@ -332,12 +277,13 @@ html[data-velvet] .plat-ios .ios-tab-pane-hidden {
   position: relative;
   overflow: hidden;
   border-radius: 21px;
-  padding: 18px 16px 14px;
-  color: #ebe6df;
+  padding: 18px 16px 15px;
+  color: #ffffff;
   background:
-    radial-gradient(ellipse 85% 95% at 88% 12%, rgb(255 250 242 / 0.06), transparent 55%),
-    linear-gradient(140deg, var(--v-d-canvas), var(--v-d-s2) 85%);
-  box-shadow: inset 0 1px 0 rgb(255 250 242 / 0.14), inset 0 0 0 1px rgb(255 250 242 / 0.07);
+    radial-gradient(ellipse 90% 95% at 92% 10%, var(--v-accent-strong), transparent 62%),
+    radial-gradient(ellipse 70% 80% at 10% 100%, var(--v-accent), transparent 68%),
+    linear-gradient(140deg, var(--v-d-canvas), var(--v-d-s2));
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.28), inset 0 0 0 1px rgb(255 255 255 / 0.12);
 }
 .velvet-stage-top {
   display: flex;
@@ -346,94 +292,69 @@ html[data-velvet] .plat-ios .ios-tab-pane-hidden {
   gap: 8px;
 }
 .velvet-eyebrow {
-  font-size: 10.5px;
-  font-weight: 640;
+  font-size: 11px;
+  font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--v-accent);
+  color: rgb(255 255 255 / 0.92);
 }
 .velvet-spring-btn {
-  height: 28px;
-  padding: 0 12px;
+  height: 29px;
+  padding: 0 13px;
   border-radius: 999px;
-  font-size: 11.5px;
-  font-weight: 620;
-  color: #171411;
-  background: var(--v-accent);
-  box-shadow: inset 0 1px 0 rgb(255 252 246 / 0.4), 0 3px 10px rgb(0 0 0 / 0.22);
+  font-size: 12px;
+  font-weight: 660;
+  color: #0b1018;
+  background: rgb(255 255 255 / 0.92);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.2);
 }
 .velvet-stage-title {
   display: block;
-  margin: 7px 0 3px;
-  font-size: 22px;
-  font-weight: 720;
-  letter-spacing: -0.024em;
-  line-height: 1.2;
+  margin: 8px 0 3px;
+  font-size: 24px;
+  font-weight: 760;
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+  text-shadow: 0 2px 10px rgb(0 0 0 / 0.18);
 }
 .velvet-stage-sub {
-  font-size: 12px;
-  color: rgb(235 230 223 / 0.66);
-  margin: 0 0 12px;
+  font-size: 12.5px;
+  color: rgb(255 255 255 / 0.84);
+  margin: 0 0 14px;
 }
 
-/* Live 70 : 25 : 5 Ratio Bar */
-.velvet-ratio-bar {
-  display: flex;
-  height: 7px;
-  border-radius: 999px;
-  overflow: hidden;
-  margin-bottom: 12px;
-  box-shadow: inset 0 0 0 1px rgb(255 250 242 / 0.12);
-}
-.velvet-ratio-70 { flex: 70; background: var(--v-d-canvas); }
-.velvet-ratio-25 { flex: 25; background: var(--v-d-s3); }
-.velvet-ratio-5  { flex: 5;  background: var(--v-accent); }
-
-.velvet-group {
-  margin-top: 9px;
-}
-.velvet-group:first-of-type {
-  margin-top: 0;
-}
-.velvet-group-label {
-  font-size: 10.5px;
-  font-weight: 560;
-  letter-spacing: 0.08em;
-  color: rgb(235 230 223 / 0.48);
-  margin-bottom: 6px;
-}
 .velvet-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 6px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
 }
 .velvet-chip {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 5px;
-  height: 34px;
-  padding: 0 4px;
-  border-radius: 11px;
-  font-size: 11.5px;
-  font-weight: 540;
-  color: rgb(235 230 223 / 0.8);
-  background: rgb(255 250 242 / 0.05);
-  box-shadow: inset 0 0 0 1px rgb(255 250 242 / 0.09);
+  gap: 7px;
+  height: 40px;
+  padding: 0 8px;
+  border-radius: 14px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: rgb(255 255 255 / 0.9);
+  background: rgb(10 14 22 / 0.42);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.16);
   white-space: nowrap;
 }
 .velvet-chip[aria-pressed="true"] {
-  color: #f7f3ee;
-  background: rgb(255 250 242 / 0.12);
-  box-shadow: inset 0 0 0 1.4px var(--v-accent);
+  color: #0b1018;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgb(0 0 0 / 0.22);
 }
 .velvet-chip-dot {
-  width: 11px;
-  height: 11px;
+  width: 15px;
+  height: 15px;
   flex-shrink: 0;
   border-radius: 50%;
-  background: radial-gradient(circle at 32% 28%, #fff7, transparent 42%), linear-gradient(140deg, var(--v-accent), var(--v-accent-strong));
-  box-shadow: 0 1px 3px rgb(0 0 0 / 0.35);
+  background: radial-gradient(circle at 30% 25%, #fff9, transparent 38%), linear-gradient(135deg, var(--v-accent), var(--v-accent-strong));
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.28);
 }
 
 .velvet-controls {
@@ -450,7 +371,7 @@ html[data-velvet] .plat-ios .ios-tab-pane-hidden {
 }
 .velvet-row-label {
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 620;
   color: var(--p-on);
   white-space: nowrap;
 }
@@ -468,7 +389,7 @@ html[data-velvet] .plat-ios .ios-tab-pane-hidden {
   height: 36px;
   border-radius: 12px;
   font-size: 12.5px;
-  font-weight: 560;
+  font-weight: 580;
   color: var(--p-on);
   background: var(--p-s2);
   box-shadow: inset 0 0 0 1px var(--ios-edge);

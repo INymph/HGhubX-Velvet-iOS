@@ -69,11 +69,11 @@ jobs:
 
       - name: Build unsigned iOS IPA
         working-directory: source
-        run: bash scripts/build-ios-unsigned.sh 3.8.2-Velvet12
+        run: bash scripts/build-ios-unsigned.sh 3.8.2-VelvetPop
 
       - name: Upload IPA artifact
         uses: actions/upload-artifact@v4
         with:
-          name: HGhubX-Velvet12-iOS
+          name: HGhubX-VelvetPop-iOS
           path: source/artifacts/*.ipa
           if-no-files-found: error
